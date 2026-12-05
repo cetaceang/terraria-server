@@ -1,7 +1,7 @@
 FROM debian:bookworm-slim
 
 # 版本参数 - 更新时只需修改这里
-ARG VERSION=1452
+ARG VERSION=1462
 
 # 安装依赖
 RUN apt-get update && apt-get install -y \
